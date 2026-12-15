@@ -10,10 +10,10 @@ You can reset your password from the sign-in screen.
 2. Tap **Forgot password?**.
 3. Enter your work email address and tap **Send link**.
 4. Open the email from Acme and tap **Reset password**. The link works for 30 minutes.
-5. Enter a new password. It must be at least 8 characters long and include a number.
+5. Enter a new password. It must be at least 12 characters long and include a number and a symbol. You can't reuse any of your last five passwords.
 6. Tap **Save**.
 
-The app signs you out on all your other devices after you reset your password.
+The app signs you out on all your other devices after you reset your password. It also turns off Face ID and fingerprint sign-in, so you need to [turn it on again](../security/biometric-sign-in.mdx).
 
 ## You didn't get the email
 
