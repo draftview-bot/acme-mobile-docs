@@ -9,6 +9,7 @@ Acme Mobile lets you approve requests, check your schedule, and message your tea
 ## Get started
 
 - [Install the app](getting-started/install.md)
+- [Create an account](getting-started/create-account.md)
 - [Sign in](getting-started/sign-in.md)
 
 ## Manage your account

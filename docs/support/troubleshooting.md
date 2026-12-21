@@ -8,6 +8,12 @@ title: Troubleshoot common problems
 
 Update the app to the latest version. If it still closes, restart your phone.
 
+## I didn't get the verification email
+
+- Check your junk or spam folder.
+- Wait five minutes, then tap **Resend link** on the sign-in screen.
+- Ask your IT team if your company blocks email from Acme.
+
 ## I don't get notifications
 
 1. Open your phone's settings.
