@@ -16,6 +16,11 @@ Acme Mobile lets you approve requests, check your schedule, and message your tea
 - [Reset your password](account/reset-password.md)
 - [Manage signed-in devices](account/manage-devices.md)
 
+## See what's new
+
+- [Android release notes](release-notes/android-update.md)
+- [iOS release notes](release-notes/ios-update.md)
+
 ## Get help
 
 - [Troubleshoot common problems](support/troubleshooting.md)

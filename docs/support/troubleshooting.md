@@ -8,6 +8,10 @@ title: Troubleshoot common problems
 
 Update the app to the latest version. If it still closes, restart your phone.
 
+## I can't update the app on Android
+
+Acme Mobile needs Android 12 or later. If Google Play doesn't show **Update**, check your Android version in **Settings** > **About phone**.
+
 ## I don't get notifications
 
 1. Open your phone's settings.
