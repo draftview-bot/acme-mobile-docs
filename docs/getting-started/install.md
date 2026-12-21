@@ -20,4 +20,4 @@ Acme Mobile runs on iOS 16 or later and Android 12 or later.
 
 If your company manages your phone, the app might already be installed. Check your home screen before you download it.
 
-After you install the app, [sign in](sign-in.md).
+After you install the app, [sign in](sign-in.md). If you don't have an Acme account yet, [create one](create-account.md) first.
